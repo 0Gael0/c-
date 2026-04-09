@@ -8,6 +8,7 @@ int main()
     float some{14.0f};
     int dix = 0b1011;
     std::string message{"Tsika poins ai"};
+    const float pi{3.14};
 
     std::cout << is_secure << std::endl;
     std::cout << some_number << std::endl;
