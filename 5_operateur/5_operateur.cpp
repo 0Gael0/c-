@@ -12,13 +12,13 @@ operateur de comparaison  : < <= >= == !=
     int niveau;
 
     //result = (5 - 2) * 2;
-    result = (5 != 9);
-    niveau = 78;
+    result = 0;
+    niveau = 0;
+
+    //result = niveau++;
+    result = ++niveau;
     std::cout << "result : " << result << std::endl;
     std::cout << "niveau du joueur : " << niveau << std::endl;
-    niveau++;
-    std::cout << "niveau du joueur : " << niveau << std::endl;
-
 
     return 0;
 }
